@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RepoMind | Repository Intelligence</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">R</span><div><b>RepoMind</b><small>SOFTWARE ENGINEERING INTELLIGENCE</small></div></div><span class="status"><i></i> Local analysis workspace</span></header>
+<main>
+<section class="hero"><div><p class="eyebrow">UNDERSTAND YOUR CODEBASE</p><h1>Know what your code<br><em>changes could break.</em></h1><p class="sub">Upload a Python repository ZIP to map its structure, inspect dependencies, discover tests and identify complexity hotspots.</p></div><div class="hero-art">{"<br>"}<span>CODE</span><b>→</b><span>INSIGHT</span></div></section>
+<section class="panel upload-panel">
+<div class="section-head"><div><p class="eyebrow">01 / CONNECT REPOSITORY</p><h2>Bring your codebase</h2></div><span class="tag">ZIP · MAX 50 MB</span></div>
+<div id="drop" class="drop"><div class="upload-icon">↑</div><b>Choose a repository ZIP</b><p>Export or compress your project folder, then upload it here.</p><input id="file" type="file" accept=".zip"><label for="file" class="button secondary">Browse ZIP file</label><div id="filename" class="muted">No file selected</div></div>
+<div class="actions"><button id="upload" class="button" disabled>Upload repository</button><button id="analyze" class="button" disabled>Analyze repository →</button></div><div id="message" class="message">Waiting for a repository.</div>
+</section>
+<section id="results" class="hidden">
+<div class="section-head"><div><p class="eyebrow">02 / REPOSITORY REPORT</p><h2>Analysis overview</h2></div><span id="project" class="tag"></span></div>
+<div id="stats" class="stats"></div>
+<div class="grid">
+<div class="panel"><div class="section-head"><h3>Risk & complexity hotspots</h3><span class="tag">HEURISTIC</span></div><div id="risks"></div></div>
+<div class="panel"><div class="section-head"><h3>Discovered tests</h3><span class="tag">TEST DISCOVERY</span></div><div id="tests"></div></div>
+</div>
+<div class="panel"><div class="section-head"><h3>Dependency relationships</h3><span class="tag">IMPORT-BASED</span></div><div id="deps" class="table-wrap"></div></div>
+<div class="panel"><div class="section-head"><h3>Code symbols</h3><span class="tag">AST PARSING</span></div><div id="symbols" class="table-wrap"></div></div>
+<div class="panel"><h3>Interpretation & limitations</h3><ul id="limits"></ul></div>
+</section>
+<footer>RepoMind MVP · Runs locally · Your uploaded repository stays on this machine</footer>
+</main><script src="/static/app.js"></script>
+</body></html>
